@@ -1,56 +1,46 @@
-# Hi, I'm Kaka 👋
+# Kaka
 
-**I build secrets & safety infrastructure for the age of AI agents.**
+**Building least-privilege infrastructure for non-human callers.**
 
-DevOps / platform engineer by trade (Kubernetes, networking, Zero Trust),
-with a long-running obsession with applied cryptography and key management.
-When you hand the keyboard to an autonomous agent, the old assumptions about
-*who can read your secrets* and *who can sign a transaction* break. I build
-the missing rails.
+I'm a platform / DevOps engineer working across Kubernetes, networking, Zero Trust,
+and real-time systems. My open-source work applies cryptographic and policy boundaries
+to AI agents: let them use privileged capabilities without inheriting raw secrets or
+unconstrained authority.
 
----
+[![Blog](https://img.shields.io/badge/blog-kakacn.com-59636e?style=flat-square)](https://blog.kakacn.com/)
+[![Focus](https://img.shields.io/badge/focus-agent%20security-64748b?style=flat-square)](https://github.com/kaka-milan-22/AnB)
 
-### 🔐 Secrets & key custody for agents
+## Current focus
 
-- **[AnB](https://github.com/kaka-milan-22/AnB)** — *Alice & Bob* · `Go`
-  A client/server secrets vault for the age of AI agents. The client (**Alice**)
-  keeps only ciphertext on disk; the master key lives inside a separate
-  authenticated daemon (**Bob**) and acts as an encrypt/decrypt oracle over
-  mutual TLS — the key never touches the client. Spiritual successor to
-  agent-vault, with custody split into its own service.
+```text
+untrusted agent  →  constrained interface  →  policy / custody boundary  →  capability
+                      MCP · CLI · JSON          mTLS · allowlists             secrets · K8s · EVM
+```
 
-- **[agent-vault](https://github.com/kaka-milan-22/agent-vault)** — `TypeScript` · [npm](https://www.npmjs.com/package/@kaka-milan-22/agent-vault)
-  Keep secrets hidden from AI agents. A secret-aware file I/O layer: agents see
-  placeholders like `<agent-vault:openai-key>`, never the real values that would
-  otherwise flow through an LLM provider's servers.
+Prompt instructions are guidance. Security guarantees belong below the model—in
+identity, authorization, key custody, policy enforcement, and auditable execution.
 
-- **[Encipherr (aes_cli)](https://github.com/kaka-milan-22/aes_cli)** — `Python`
-  A no-frills local AES-256-GCM encryption CLI for text and files. Key via env
-  var only; authenticated encryption; never overwrites your originals.
+## Featured work
 
-### 🤖 Agent-native infrastructure
+| Project | What it does | Boundary |
+|---|---|---|
+| **[AnB](https://github.com/kaka-milan-22/AnB)** · Go | Self-hosted secrets vault and compact KMS for AI agents | The client keeps ciphertext; a separate mTLS daemon holds the master key |
+| **[AnB MCP](https://github.com/kaka-milan-22/AnB_MCP)** · Go | Lets agents use secrets through MCP without returning plaintext | Dedicated identity, scoped authorization, command allowlists, redacted output |
+| **[kops](https://github.com/kaka-milan-22/kops)** · Python | Read-only Kubernetes diagnostics exposed as structured MCP tools | Hardcoded safe verbs, validated inputs, bounded output |
+| **[wallet](https://github.com/kaka-milan-22/wallet)** · Python | Agent-native EVM wallet with machine-readable workflows | Policy gates, idempotency, audit trail, isolated signing path |
 
-- **[wallet](https://github.com/kaka-milan-22/wallet)** — `Python`
-  An AI-agent-native EVM wallet — a CLI built for LLM agents, scripts, and cron
-  jobs to call, with safety rails an autonomous caller can't bypass.
+Also building **[kind-reminder](https://github.com/kaka-milan-22/kind-reminder)** for
+single-node task orchestration and **[Encipherr](https://github.com/kaka-milan-22/aes_cli)**
+for local AES-256-GCM encryption. **[agent-vault](https://github.com/kaka-milan-22/agent-vault)**
+is the TypeScript predecessor to AnB and established its placeholder-based redaction model.
 
-- **[kops](https://github.com/kaka-milan-22/kops)** — `Python`
-  Read-only `kubectl` exposed to Claude Code as an MCP server. Verbs are
-  hardcoded and safe; returns structured JSON instead of text tables. One-shot
-  `triage` and `inventory` tools collapse multi-step diagnostics into a single
-  round-trip.
+## Engineering principles
 
-- **[kind-reminder](https://github.com/kaka-milan-22/kind-reminder)** — `Go`
-  A single-node task orchestration engine: scheduled, ordered steps
-  (Shell → Webhook → Notification) where each step can reference prior results.
-  API-first, zero external dependencies.
+| Principle | Practical consequence |
+|---|---|
+| Least privilege by construction | Give each agent only the identity, commands, and resources required for one job |
+| Separate custody from execution | The component performing work should not own the root secret or signing key |
+| Enforce below the prompt | Safety controls live in code and policy, not in instructions the model may ignore |
+| Design for machines | Stable CLIs, structured JSON, idempotency, bounded output, and useful audit trails |
 
----
-
-### Stack
-
-`Go` · `Python` · `Kubernetes` · `mTLS / PKI` · `AES-GCM` · `MCP` · `EVM / on-chain` · `Cloudflare Workers`
-
-> Theme: the same principle runs through all of it — **least privilege for
-> non-human callers.** Agents are powerful and careless; the infrastructure has
-> to assume the caller can't be trusted to behave.
+`Go` · `Python` · `Kubernetes` · `MCP` · `mTLS / PKI` · `AES-GCM` · `EVM` · `Terraform`
