@@ -34,6 +34,12 @@ single-node task orchestration and **[Encipherr](https://github.com/kaka-milan-2
 for local AES-256-GCM encryption. **[agent-vault](https://github.com/kaka-milan-22/agent-vault)**
 is the TypeScript predecessor to AnB and established its placeholder-based redaction model.
 
+### Developer tools
+
+**[LingoTap](https://github.com/kaka-milan-22/LingoTap/blob/code/README.md)** is an original Chrome extension I built for learning English as I browse. It translates selected text with a choice of LLM providers, reads it aloud, and saves vocabulary in context. Built with TypeScript, WXT, and Manifest V3, it has automated browser regression tests and downloadable [Chrome releases](https://github.com/kaka-milan-22/LingoTap/releases).
+
+**[IT Tools](https://github.com/kaka-milan-22/it-tools)** is a fork of [upstream IT-Tools](https://github.com/CorentinTh/it-tools) that I maintain and deploy on Cloudflare Pages at [tools.kakacn.com](https://tools.kakacn.com/). The live site offers 86 developer utilities. My work on the fork includes searchable tool guides, isolation for pages that handle sensitive inputs, and automated tests for cryptographic behavior and browser regressions.
+
 ## Engineering principles
 
 | Principle | Practical consequence |
