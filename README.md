@@ -26,6 +26,7 @@ identity, authorization, key custody, policy enforcement, and auditable executio
 |---|---|---|
 | **[AnB](https://github.com/kaka-milan-22/AnB)** · Go | Self-hosted secrets vault and compact KMS for AI agents | The client keeps ciphertext; a separate mTLS daemon holds the master key |
 | **[AnB MCP](https://github.com/kaka-milan-22/AnB_MCP)** · Go | Lets agents use secrets through MCP without returning plaintext | Dedicated identity, scoped authorization, command allowlists, redacted output |
+| **[RepoAudit](https://github.com/kaka-milan-22/repoaudit)** · Python | Static security auditing CLI for inspecting repositories before running their code | Traces sensitive data from source to destination and records supply chain evidence at a specific commit |
 | **[kops](https://github.com/kaka-milan-22/kops)** · Python | Read-only Kubernetes diagnostics exposed as structured MCP tools | Hardcoded safe verbs, validated inputs, bounded output |
 | **[wallet](https://github.com/kaka-milan-22/wallet)** · Python | Agent-native EVM wallet with machine-readable workflows | Policy gates, idempotency, audit trail, isolated signing path |
 
