@@ -16,7 +16,7 @@ I built [LingoTap](https://github.com/kaka-milan-22/LingoTap) to learn English w
 
 [![Add to Chrome](https://img.shields.io/badge/Add%20to%20Chrome-406552?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/lingotap/cfdncgeodbegdpcedkcgnofdkpnkmjdg)
 
-![Selecting an English X post, clicking Translate in LingoTap, and reading the Chinese translation with vocabulary in context.](assets/lingotap-demo.gif)
+![LingoTap translates a multi-clause sentence from NASA Webb’s X post into Chinese and explains “wide field” and “unprecedented detail.”](assets/lingotap-demo.gif)
 
 Built with TypeScript, WXT, and Manifest V3, with a choice of LLM providers and automated browser regression tests. [GitHub releases](https://github.com/kaka-milan-22/LingoTap/releases)
 
