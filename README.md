@@ -2,7 +2,7 @@
 
 **Building least-privilege infrastructure for non-human callers.**
 
-I'm a platform / DevOps engineer working across Kubernetes, networking, Zero Trust,
+I'm a Senior DevOps Engineer and independent developer working across Kubernetes, networking, Zero Trust,
 and real-time systems. My open-source work applies cryptographic and policy boundaries
 to AI agents: let them use privileged capabilities without inheriting raw secrets or
 unconstrained authority.
@@ -10,9 +10,11 @@ unconstrained authority.
 [![Blog](https://img.shields.io/badge/blog-kakacn.com-59636e?style=flat-square)](https://blog.kakacn.com/)
 [![Focus](https://img.shields.io/badge/focus-agent%20security-64748b?style=flat-square)](https://github.com/kaka-milan-22/AnB)
 
-## LingoTap
+## Featured project · LingoTap
 
 I built [LingoTap](https://github.com/kaka-milan-22/LingoTap) to learn English while browsing. Select a sentence to see its translation in context, hear it read aloud, or save a word for later.
+
+[Official website](https://lingotap.kakacn.com/?utm_source=github&utm_medium=referral&utm_campaign=github_profile) · [GitHub repository](https://github.com/kaka-milan-22/LingoTap)
 
 [![Add to Chrome](https://img.shields.io/badge/Add%20to%20Chrome-406552?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/lingotap/cfdncgeodbegdpcedkcgnofdkpnkmjdg)
 
