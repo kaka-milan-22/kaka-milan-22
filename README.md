@@ -10,6 +10,16 @@ unconstrained authority.
 [![Blog](https://img.shields.io/badge/blog-kakacn.com-59636e?style=flat-square)](https://blog.kakacn.com/)
 [![Focus](https://img.shields.io/badge/focus-agent%20security-64748b?style=flat-square)](https://github.com/kaka-milan-22/AnB)
 
+## LingoTap
+
+I built [LingoTap](https://github.com/kaka-milan-22/LingoTap) to learn English while browsing. Select a sentence to see its translation in context, hear it read aloud, or save a word for later.
+
+[![Add to Chrome](https://img.shields.io/badge/Add%20to%20Chrome-406552?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/lingotap/cfdncgeodbegdpcedkcgnofdkpnkmjdg)
+
+![LingoTap translates a selected English sentence into Chinese and shows the meaning and pronunciation of “resilient.”](assets/lingotap-demo.gif)
+
+Built with TypeScript, WXT, and Manifest V3, with a choice of LLM providers and automated browser regression tests. [GitHub releases](https://github.com/kaka-milan-22/LingoTap/releases)
+
 ## Current focus
 
 ```text
@@ -36,8 +46,6 @@ for local AES-256-GCM encryption. **[agent-vault](https://github.com/kaka-milan-
 is the TypeScript predecessor to AnB and established its placeholder-based redaction model.
 
 ### Developer tools
-
-**[LingoTap](https://github.com/kaka-milan-22/LingoTap/blob/code/README.md)** is an original Chrome extension I built for learning English as I browse. It translates selected text with a choice of LLM providers, reads it aloud, and saves vocabulary in context. Built with TypeScript, WXT, and Manifest V3, it has automated browser regression tests and downloadable [Chrome releases](https://github.com/kaka-milan-22/LingoTap/releases).
 
 **[IT Tools](https://github.com/kaka-milan-22/it-tools)** is a fork of [upstream IT-Tools](https://github.com/CorentinTh/it-tools) that I maintain and deploy on Cloudflare Pages at [tools.kakacn.com](https://tools.kakacn.com/). The live site offers 86 developer utilities. My work on the fork includes searchable tool guides, isolation for pages that handle sensitive inputs, and automated tests for cryptographic behavior and browser regressions.
 
